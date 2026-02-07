@@ -47,7 +47,7 @@ This project currently focuses on frontend architecture and AI interaction. Back
 
 ## Live Demo
 
-**Check This Out:** Coming Soon...
+**Check This Out:** https://puter.com/app/ai-chat-app-7
 
 ## License
 
