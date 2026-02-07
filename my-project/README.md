@@ -1,16 +1,61 @@
-# React + Vite
+# 🤖 AI Chat App – Browser-Based AI Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+AI Chat App is a modern, browser-based chat application that allows users to interact with an AI assistant in real time. The app runs entirely on the client side and uses an injected AI runtime to generate responses without requiring a custom backend.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Real-time AI chat interface
+- Automatic AI readiness detection
+- Smooth auto-scrolling chat experience
+- User and AI message separation
+- Loading indicators while AI responds
+- Keyboard support (Enter to send)
+- Responsive and modern UI design
+- Fully client-side execution
 
-## React Compiler
+## Tech Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React (Vite)
+- JavaScript (ES6+)
+- Tailwind CSS
+- Puter AI (browser-injected AI runtime)
 
-## Expanding the ESLint configuration
+## How It Works
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. AI Initialization  
+   The app continuously checks for the availability of `window.puter.ai.chat`. Once detected, the AI is marked as ready.
+
+2. User Input  
+   Users type messages into the input field and send them via the Send button or Enter key.
+
+3. AI Processing  
+   Messages are sent directly to the Puter AI runtime from the browser without a backend server.
+
+4. Response Rendering  
+   AI responses are displayed in a chat-style interface with loading indicators and automatic scrolling.
+
+## Current Status
+
+Fully functional client-side AI chat application.
+
+- AI readiness detection works correctly
+- Messages are exchanged in real time
+- Loading and error states are handled
+- Clean and responsive UI implemented
+
+This project currently focuses on frontend architecture and AI interaction. Backend features such as authentication, persistence, or multi-user support are not implemented yet.
+
+## Live Demo
+
+**Check This Out:** Coming Soon...
+
+## License
+
+This project is licensed under the MIT License. See the LICENSE file for details.
+
+## Author
+
+Harsh Kotwal
+
+- GitHub: https://github.com/HarshKotwal
+- LinkedIn: https://www.linkedin.com/in/harshkotwal07/
